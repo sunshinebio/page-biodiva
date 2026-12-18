@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BioDiVa Lab — (bio)diversity in the Anthropocene</title>
 <meta name="description" content="BioDiVa Lab is a decentralized, collaborative research network for biodiversity science across borders.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BioDiVa Lab">
+<meta property="og:title" content="BioDiVa Lab — (bio)diversity in the Anthropocene">
+<meta property="og:description" content="BioDiVa Lab is a decentralized, collaborative research network for biodiversity science across borders.">
+<meta property="og:url" content="https://biodiva.vercel.app/">
+<meta property="og:image" content="https://biodiva.vercel.app/assets/logo-chameleon.png">
+<meta property="og:image:alt" content="">
+<link rel="canonical" href="https://biodiva.vercel.app/">
 <link rel="icon" type="image/png" href="assets/logo-chameleon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,6 +21,8 @@
 </head>
 <body>
 
+<a class="skip-link" href="#conteudo" data-i18n="a11y.skip">Skip to main content</a>
+
 <div style="position:relative;overflow:hidden">
 
 <!-- ============ HEADER ============ -->
@@ -20,40 +30,41 @@
   <div class="header-rainbow"></div>
   <div class="container header-inner">
     <a href="#home" class="brand" data-close-menu>
-      <img src="assets/logo-chameleon.png" alt="BioDiVa Lab chameleon" class="brand-logo">
+      <img src="assets/logo-chameleon.png" alt="" class="brand-logo">
       <span class="brand-text">
-        <span class="brand-name">
+        <span class="sr-only">BioDiVa Lab</span>
+        <span class="brand-name" aria-hidden="true">
           <span class="letter">B</span><span class="letter">I</span><span class="letter">O</span><span class="letter">D</span><span class="letter">I</span><span class="letter">V</span><span class="letter">A</span><span class="letter">&nbsp;Lab</span>
         </span>
         <small class="brand-sub" data-i18n="brandSub">Laboratory of (bio)diversity in the Anthropocene</small>
       </span>
     </a>
 
-    <nav class="nav-desktop" aria-label="Primary">
+    <nav class="nav-desktop" aria-label="Primary" data-i18n-aria="aria.primary">
       <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
       <a href="#research" class="nav-link" data-i18n="nav.research">Research</a>
       <a href="#how" class="nav-link" data-i18n="nav.how">How it works</a>
     </nav>
 
     <div class="header-actions">
-      <div class="lang-switch" role="group" aria-label="Language">
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="aria.language">
         <button type="button" class="lang-btn" id="lang-en" aria-pressed="true">EN</button>
         <button type="button" class="lang-btn" id="lang-pt" aria-pressed="false">PT</button>
       </div>
-      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-mobile">
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Menu" data-i18n-aria="aria.menu" aria-expanded="false" aria-controls="nav-mobile">
         <span class="menu-toggle-bar"></span>
       </button>
     </div>
   </div>
 
-  <nav class="nav-mobile" id="nav-mobile" aria-label="Mobile" hidden>
+  <nav class="nav-mobile" id="nav-mobile" aria-label="Mobile" data-i18n-aria="aria.mobile" hidden>
     <a href="#about" class="nav-link" data-close-menu data-i18n="nav.about">About</a>
     <a href="#research" class="nav-link" data-close-menu data-i18n="nav.research">Research</a>
     <a href="#how" class="nav-link" data-close-menu data-i18n="nav.how">How it works</a>
   </nav>
 </header>
 
-<main>
+<main id="conteudo" tabindex="-1">
 
 <!-- ============ HERO ============ -->
 <section id="home" class="hero">
@@ -73,7 +84,7 @@
 <!-- ============ ABOUT ============ -->
 <section id="about" class="section--about">
   <div class="container container--narrow">
-    <span class="rv eyebrow" data-i18n="labels.about">About the lab</span>
+    <span class="rv eyebrow" role="heading" aria-level="2" data-i18n="labels.about">About the lab</span>
     <p class="rv about-lead" data-i18n="about.p1">The BioDivA Lab is a decentralized and collaborative research network designed to transform how biodiversity science is produced, shared, and applied.</p>
     <p class="rv about-body" data-i18n="about.p2">The lab connects researchers across institutions, countries, and career stages to co-develop projects in ecology, evolution, and conservation.</p>
   </div>
@@ -83,8 +94,8 @@
 <section id="mission" class="section--mission">
   <div class="container">
     <div class="rv mission-card">
-      <span class="eyebrow" data-i18n="labels.mission">Mission</span>
-      <blockquote class="mission-quote" data-i18n="mission">To promote a diverse, inclusive, and healthier scientific community, compromised with open, ethical, and transparent science production and the construction of a collaborative and transdisciplinary network to fight the complex challenges from the Anthropocene.</blockquote>
+      <span class="eyebrow" role="heading" aria-level="2" data-i18n="labels.mission">Mission</span>
+      <blockquote class="mission-quote" data-i18n="mission">To promote a diverse, inclusive, and healthier scientific community, committed to open, ethical, and transparent science production and the construction of a collaborative and transdisciplinary network to fight the complex challenges from the Anthropocene.</blockquote>
     </div>
 
     <div id="values" class="values-block">
@@ -95,7 +106,7 @@
         <div class="rv value-card"><span class="value-swatch"></span><span class="value-label" data-i18n="values.2">Innovation and Creativity</span></div>
         <div class="rv value-card"><span class="value-swatch"></span><span class="value-label" data-i18n="values.3">Education and Science Outreach</span></div>
         <div class="rv value-card"><span class="value-swatch"></span><span class="value-label" data-i18n="values.4">Inclusion and Equal Opportunities</span></div>
-        <div class="rv value-card"><span class="value-swatch"></span><span class="value-label" data-i18n="values.5">Compromise with and Equal and Sustainable World</span></div>
+        <div class="rv value-card"><span class="value-swatch"></span><span class="value-label" data-i18n="values.5">Commitment to an Equal and Sustainable World</span></div>
       </div>
     </div>
   </div>
@@ -131,7 +142,7 @@
 <!-- ============ HOW DOES IT WORK ============ -->
 <section id="how" class="section--how">
   <div class="container">
-    <h2 class="rv section-title" data-i18n="labels.how">How does it works?</h2>
+    <h2 class="rv section-title" data-i18n="labels.how">How does it work?</h2>
     <div class="rv principles-row">
       <span class="principle-chip" data-i18n="principles.0">Flexibility</span>
       <span class="principle-chip" data-i18n="principles.1">Communication</span>
@@ -142,7 +153,7 @@
     </div>
     <div class="rv how-flow">
       <span class="how-arrow" aria-hidden="true">↓</span>
-      <span class="how-hub"><img src="assets/logo-chameleon.png" alt="BioDiVa Lab"><span data-i18n="howHub">Collaborative science</span></span>
+      <span class="how-hub"><img src="assets/logo-chameleon.png" alt=""><span data-i18n="howHub">Collaborative science</span></span>
     </div>
   </div>
 </section>
@@ -172,14 +183,14 @@
 <!-- ============ NETWORK ============ -->
 <section id="network" class="section--network">
   <div class="container container--wide">
-    <span class="rv eyebrow" style="justify-content:center" data-i18n="labels.network">Collaborative network</span>
+    <span class="rv eyebrow" style="justify-content:center" role="heading" aria-level="2" data-i18n="labels.network">Collaborative network</span>
     <span class="rv countries-label" data-i18n="labels.countries">Across the world</span>
     <div class="rv countries-list" id="countries-list">
       <!-- populated by script.js from the countries data table (flags are language-independent) -->
     </div>
     <h2 class="rv section-title" data-i18n="team.title">The people of the network</h2>
 
-    <div class="rv team-filters" role="group" aria-label="Filter by research line">
+    <div class="rv team-filters" role="group" aria-label="Filter by research line" data-i18n-aria="aria.filter">
       <button type="button" class="filter-btn active" data-filter="all" data-i18n="team.filterAll">All</button>
       <button type="button" class="filter-btn" data-filter="impactos" style="--line-color:#C8F5C2" data-i18n="team.lines.0">Human Impacts</button>
       <button type="button" class="filter-btn" data-filter="governanca" style="--line-color:#B8D4FF" data-i18n="team.lines.1">Science Governance</button>
@@ -187,14 +198,14 @@
     </div>
 
     <div class="rv team-carousel">
-      <button type="button" class="team-nav team-nav--prev" id="team-prev" aria-label="Previous page">‹</button>
+      <button type="button" class="team-nav team-nav--prev" id="team-prev" aria-label="Previous page" data-i18n-aria="aria.prev">‹</button>
 
       <div class="team-grid" id="team-grid">
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/aida-p-giozza.jpeg" alt="Aída P. Giozza">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/aida-p-giozza.jpeg" alt="Aída P. Giozza">
           <span class="team-id">
-            <span class="team-name">Aída P. Giozza</span>
+            <span class="team-name" role="heading" aria-level="3">Aída P. Giozza</span>
           </span>
         </div>
         <div class="team-body">
@@ -217,9 +228,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/ana-leticia-dos-santos-lima.jpg" alt="Ana Letícia dos Santos Lima">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/ana-leticia-dos-santos-lima.jpg" alt="Ana Letícia dos Santos Lima">
           <span class="team-id">
-            <span class="team-name">Ana Letícia dos Santos Lima</span>
+            <span class="team-name" role="heading" aria-level="3">Ana Letícia dos Santos Lima</span>
             <span class="team-role" data-i18n="team.people.ana-leticia-dos-santos-lima.role">Doutorando (phd student)</span>
           </span>
         </div>
@@ -243,9 +254,9 @@
       </article>
       <article class="team-card" data-line="impactos governanca etnobiologia" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/andre-nunes.jpeg" alt="André Nunes">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/andre-nunes.jpeg" alt="André Nunes">
           <span class="team-id">
-            <span class="team-name">André Nunes</span>
+            <span class="team-name" role="heading" aria-level="3">André Nunes</span>
           </span>
         </div>
         <div class="team-body">
@@ -270,9 +281,9 @@
       </article>
       <article class="team-card" data-line="impactos etnobiologia" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/beatriz-hormanseder.jpg" alt="Beatriz Hörmanseder">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/beatriz-hormanseder.jpg" alt="Beatriz Hörmanseder">
           <span class="team-id">
-            <span class="team-name">Beatriz Hörmanseder</span>
+            <span class="team-name" role="heading" aria-level="3">Beatriz Hörmanseder</span>
             <span class="team-role" data-i18n="team.people.beatriz-hormanseder.role">Collaborating researcher</span>
           </span>
         </div>
@@ -296,9 +307,9 @@
       </article>
       <article class="team-card" data-line="impactos etnobiologia" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/camila-sant-anna.jpg" alt="Camila Sant&#x27;Anna">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/camila-sant-anna.jpg" alt="Camila Sant&#x27;Anna">
           <span class="team-id">
-            <span class="team-name">Camila Sant&#x27;Anna</span>
+            <span class="team-name" role="heading" aria-level="3">Camila Sant&#x27;Anna</span>
             <span class="team-role" data-i18n="team.people.camila-sant-anna.role">Collaborating researcher</span>
           </span>
         </div>
@@ -317,9 +328,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/caroline-tito.png" alt="Caroline Tito">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/caroline-tito.png" alt="Caroline Tito">
           <span class="team-id">
-            <span class="team-name">Caroline Tito</span>
+            <span class="team-name" role="heading" aria-level="3">Caroline Tito</span>
             <span class="team-role" data-i18n="team.people.caroline-tito.role">Doutorando (phd student)</span>
           </span>
         </div>
@@ -343,9 +354,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/charles-vinicius-de-jesus-braga.jpeg" alt="Charles Vinícius de Jesus Braga">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/charles-vinicius-de-jesus-braga.jpeg" alt="Charles Vinícius de Jesus Braga">
           <span class="team-id">
-            <span class="team-name">Charles Vinícius de Jesus Braga</span>
+            <span class="team-name" role="heading" aria-level="3">Charles Vinícius de Jesus Braga</span>
             <span class="team-role" data-i18n="team.people.charles-vinicius-de-jesus-braga.role">Collaborating researcher</span>
           </span>
         </div>
@@ -367,9 +378,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/damares-soares.jpeg" alt="Damares Soares">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/damares-soares.jpeg" alt="Damares Soares">
           <span class="team-id">
-            <span class="team-name">Damares Soares</span>
+            <span class="team-name" role="heading" aria-level="3">Damares Soares</span>
             <span class="team-role" data-i18n="team.people.damares-soares.role">Doutorando (phd student)</span>
           </span>
         </div>
@@ -392,9 +403,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/denis-bruno-santos-marques-nunes.webp" alt="Denis Bruno Santos Marques Nunes">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/denis-bruno-santos-marques-nunes.webp" alt="Denis Bruno Santos Marques Nunes">
           <span class="team-id">
-            <span class="team-name">Denis Bruno Santos Marques Nunes</span>
+            <span class="team-name" role="heading" aria-level="3">Denis Bruno Santos Marques Nunes</span>
             <span class="team-role" data-i18n="team.people.denis-bruno-santos-marques-nunes.role">Collaborating researcher</span>
           </span>
         </div>
@@ -418,9 +429,9 @@
       </article>
       <article class="team-card" data-line="etnobiologia" data-primary="etnobiologia">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/fabiola-vieira.png" alt="Fabíola Vieira">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/fabiola-vieira.png" alt="Fabíola Vieira">
           <span class="team-id">
-            <span class="team-name">Fabíola Vieira</span>
+            <span class="team-name" role="heading" aria-level="3">Fabíola Vieira</span>
             <span class="team-role" data-i18n="team.people.fabiola-vieira.role">Doutorando (phd student)</span>
           </span>
         </div>
@@ -443,9 +454,9 @@
       </article>
       <article class="team-card" data-line="etnobiologia" data-primary="etnobiologia">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/fernanda-melo-gomes.jpeg" alt="Fernanda Melo Gomes">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/fernanda-melo-gomes.jpeg" alt="Fernanda Melo Gomes">
           <span class="team-id">
-            <span class="team-name">Fernanda Melo Gomes</span>
+            <span class="team-name" role="heading" aria-level="3">Fernanda Melo Gomes</span>
             <span class="team-role" data-i18n="team.people.fernanda-melo-gomes.role">Pesquisador(a) de pós-doutorado (postdoctoral scholar)</span>
           </span>
         </div>
@@ -469,9 +480,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/hugo-andrade.jpeg" alt="Hugo Andrade">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/hugo-andrade.jpeg" alt="Hugo Andrade">
           <span class="team-id">
-            <span class="team-name">Hugo Andrade</span>
+            <span class="team-name" role="heading" aria-level="3">Hugo Andrade</span>
             <span class="team-role" data-i18n="team.people.hugo-andrade.role">Pesquisador(a) de pós-doutorado (postdoctoral scholar)</span>
           </span>
         </div>
@@ -495,9 +506,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/joao-pedro-ramos-couto.jpg" alt="João Pedro Ramos Couto">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/joao-pedro-ramos-couto.jpg" alt="João Pedro Ramos Couto">
           <span class="team-id">
-            <span class="team-name">João Pedro Ramos Couto</span>
+            <span class="team-name" role="heading" aria-level="3">João Pedro Ramos Couto</span>
             <span class="team-role" data-i18n="team.people.joao-pedro-ramos-couto.role">IC (undergraduate research)</span>
           </span>
         </div>
@@ -520,9 +531,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/juliana-moraes.png" alt="Juliana Moraes">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/juliana-moraes.png" alt="Juliana Moraes">
           <span class="team-id">
-            <span class="team-name">Juliana Moraes</span>
+            <span class="team-name" role="heading" aria-level="3">Juliana Moraes</span>
             <span class="team-role" data-i18n="team.people.juliana-moraes.role">phd student</span>
           </span>
         </div>
@@ -545,9 +556,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/karen-nascimento.png" alt="Karen Nascimento">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/karen-nascimento.png" alt="Karen Nascimento">
           <span class="team-id">
-            <span class="team-name">Karen Nascimento</span>
+            <span class="team-name" role="heading" aria-level="3">Karen Nascimento</span>
             <span class="team-role" data-i18n="team.people.karen-nascimento.role">Collaborating researcher</span>
           </span>
         </div>
@@ -572,9 +583,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/lavinia-conceicao-ribeiro.jpg" alt="Lavínia Conceição Ribeiro">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/lavinia-conceicao-ribeiro.jpg" alt="Lavínia Conceição Ribeiro">
           <span class="team-id">
-            <span class="team-name">Lavínia Conceição Ribeiro</span>
+            <span class="team-name" role="heading" aria-level="3">Lavínia Conceição Ribeiro</span>
             <span class="team-role" data-i18n="team.people.lavinia-conceicao-ribeiro.role">Collaborating researcher</span>
           </span>
         </div>
@@ -597,9 +608,9 @@
       </article>
       <article class="team-card" data-line="etnobiologia" data-primary="etnobiologia">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/lucca-izaguirres-souza.jpeg" alt="Lucca Izaguirres Souza">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/lucca-izaguirres-souza.jpeg" alt="Lucca Izaguirres Souza">
           <span class="team-id">
-            <span class="team-name">Lucca Izaguirres Souza</span>
+            <span class="team-name" role="heading" aria-level="3">Lucca Izaguirres Souza</span>
             <span class="team-role" data-i18n="team.people.lucca-izaguirres-souza.role">Collaborating researcher</span>
           </span>
         </div>
@@ -621,9 +632,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/marcelle-heliopolis.jpg" alt="Marcelle Heliópolis">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/marcelle-heliopolis.jpg" alt="Marcelle Heliópolis">
           <span class="team-id">
-            <span class="team-name">Marcelle Heliópolis</span>
+            <span class="team-name" role="heading" aria-level="3">Marcelle Heliópolis</span>
             <span class="team-role" data-i18n="team.people.marcelle-heliopolis.role">Collaborating researcher</span>
           </span>
         </div>
@@ -647,9 +658,9 @@
       </article>
       <article class="team-card" data-line="governanca etnobiologia" data-primary="governanca">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/maria-amazonas-mura.jpeg" alt="Maria Amazonas Mura">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/maria-amazonas-mura.jpeg" alt="Maria Amazonas Mura">
           <span class="team-id">
-            <span class="team-name">Maria Amazonas Mura</span>
+            <span class="team-name" role="heading" aria-level="3">Maria Amazonas Mura</span>
           </span>
         </div>
         <div class="team-body">
@@ -673,9 +684,9 @@
       </article>
       <article class="team-card" data-line="etnobiologia" data-primary="etnobiologia">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/marina-sunshine-souza-lobo-dos-santos.jpg" alt="Marina Sunshine Souza Lobo dos Santos">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/marina-sunshine-souza-lobo-dos-santos.jpg" alt="Marina Sunshine Souza Lobo dos Santos">
           <span class="team-id">
-            <span class="team-name">Marina Sunshine Souza Lobo dos Santos</span>
+            <span class="team-name" role="heading" aria-level="3">Marina Sunshine Souza Lobo dos Santos</span>
             <span class="team-role" data-i18n="team.people.marina-sunshine-souza-lobo-dos-santos.role">Mestrando (masters student)</span>
           </span>
         </div>
@@ -699,9 +710,9 @@
       </article>
       <article class="team-card" data-line="governanca" data-primary="governanca">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/murillo-medeiros-carvalho.jpg" alt="Murillo Medeiros Carvalho">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/murillo-medeiros-carvalho.jpg" alt="Murillo Medeiros Carvalho">
           <span class="team-id">
-            <span class="team-name">Murillo Medeiros Carvalho</span>
+            <span class="team-name" role="heading" aria-level="3">Murillo Medeiros Carvalho</span>
             <span class="team-role" data-i18n="team.people.murillo-medeiros-carvalho.role">Collaborating researcher</span>
           </span>
         </div>
@@ -721,9 +732,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/nolga-elia.jpg" alt="Nolga Eliã">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/nolga-elia.jpg" alt="Nolga Eliã">
           <span class="team-id">
-            <span class="team-name">Nolga Eliã</span>
+            <span class="team-name" role="heading" aria-level="3">Nolga Eliã</span>
             <span class="team-role" data-i18n="team.people.nolga-elia.role">Mestrando (masters student)</span>
           </span>
         </div>
@@ -748,9 +759,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/patricia-neves-pereira.jpeg" alt="Patrícia Neves Pereira">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/patricia-neves-pereira.jpeg" alt="Patrícia Neves Pereira">
           <span class="team-id">
-            <span class="team-name">Patrícia Neves Pereira</span>
+            <span class="team-name" role="heading" aria-level="3">Patrícia Neves Pereira</span>
             <span class="team-role" data-i18n="team.people.patricia-neves-pereira.role">Collaborating researcher</span>
           </span>
         </div>
@@ -770,9 +781,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/rafaela-da-silva-lampa.jpeg" alt="Rafaela da Silva Lampa">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/rafaela-da-silva-lampa.jpeg" alt="Rafaela da Silva Lampa">
           <span class="team-id">
-            <span class="team-name">Rafaela da Silva Lampa</span>
+            <span class="team-name" role="heading" aria-level="3">Rafaela da Silva Lampa</span>
           </span>
         </div>
         <div class="team-body">
@@ -794,9 +805,9 @@
       </article>
       <article class="team-card" data-line="impactos governanca etnobiologia" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/ricardo-santos-magalhaes.jpg" alt="Ricardo Santos Magalhães">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/ricardo-santos-magalhaes.jpg" alt="Ricardo Santos Magalhães">
           <span class="team-id">
-            <span class="team-name">Ricardo Santos Magalhães</span>
+            <span class="team-name" role="heading" aria-level="3">Ricardo Santos Magalhães</span>
             <span class="team-role" data-i18n="team.people.ricardo-santos-magalhaes.role">Mestrando (masters student)</span>
           </span>
         </div>
@@ -822,9 +833,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/silvana-silva-dos-santos.jpeg" alt="Silvana Silva dos Santos">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/silvana-silva-dos-santos.jpeg" alt="Silvana Silva dos Santos">
           <span class="team-id">
-            <span class="team-name">Silvana Silva dos Santos</span>
+            <span class="team-name" role="heading" aria-level="3">Silvana Silva dos Santos</span>
           </span>
         </div>
         <div class="team-body">
@@ -845,9 +856,9 @@
       </article>
       <article class="team-card" data-line="etnobiologia" data-primary="etnobiologia">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/thamyres-da-costa-freitas.jpg" alt="Thamyres da Costa Freitas">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/thamyres-da-costa-freitas.jpg" alt="Thamyres da Costa Freitas">
           <span class="team-id">
-            <span class="team-name">Thamyres da Costa Freitas</span>
+            <span class="team-name" role="heading" aria-level="3">Thamyres da Costa Freitas</span>
             <span class="team-role" data-i18n="team.people.thamyres-da-costa-freitas.role">Doutorando (phd student)</span>
           </span>
         </div>
@@ -870,9 +881,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/thieres-almeida.jpg" alt="Thieres Almeida">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/thieres-almeida.jpg" alt="Thieres Almeida">
           <span class="team-id">
-            <span class="team-name">Thieres Almeida</span>
+            <span class="team-name" role="heading" aria-level="3">Thieres Almeida</span>
             <span class="team-role" data-i18n="team.people.thieres-almeida.role">Collaborating researcher</span>
           </span>
         </div>
@@ -896,9 +907,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/vitoria-ribeiro.jpg" alt="Vitória Ribeiro">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/vitoria-ribeiro.jpg" alt="Vitória Ribeiro">
           <span class="team-id">
-            <span class="team-name">Vitória Ribeiro</span>
+            <span class="team-name" role="heading" aria-level="3">Vitória Ribeiro</span>
             <span class="team-role" data-i18n="team.people.vitoria-ribeiro.role">Doutorando (phd student)</span>
           </span>
         </div>
@@ -922,9 +933,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/lais-doria.jpg" alt="Laís Dória">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/lais-doria.jpg" alt="Laís Dória">
           <span class="team-id">
-            <span class="team-name">Laís Dória</span>
+            <span class="team-name" role="heading" aria-level="3">Laís Dória</span>
             <span class="team-role" data-i18n="team.people.lais-doria.role">IC (undergraduate research)</span>
           </span>
         </div>
@@ -945,9 +956,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/lucas-araujo-faria.webp" alt="Lucas Araújo Faria">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/lucas-araujo-faria.webp" alt="Lucas Araújo Faria">
           <span class="team-id">
-            <span class="team-name">Lucas Araújo Faria</span>
+            <span class="team-name" role="heading" aria-level="3">Lucas Araújo Faria</span>
             <span class="team-role" data-i18n="team.people.lucas-araujo-faria.role">IC (undergraduate research)</span>
           </span>
         </div>
@@ -970,9 +981,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/beatriz-de-jesus-garcia.jpeg" alt="Beatriz de Jesus Garcia">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/beatriz-de-jesus-garcia.jpeg" alt="Beatriz de Jesus Garcia">
           <span class="team-id">
-            <span class="team-name">Beatriz de Jesus Garcia</span>
+            <span class="team-name" role="heading" aria-level="3">Beatriz de Jesus Garcia</span>
             <span class="team-role" data-i18n="team.people.beatriz-de-jesus-garcia.role">Collaborating researcher</span>
           </span>
         </div>
@@ -990,9 +1001,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/daniel-araujo.jpg" alt="Daniel Araujo">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/daniel-araujo.jpg" alt="Daniel Araujo">
           <span class="team-id">
-            <span class="team-name">Daniel Araujo</span>
+            <span class="team-name" role="heading" aria-level="3">Daniel Araujo</span>
             <span class="team-role" data-i18n="team.people.daniel-araujo.role">Collaborating researcher</span>
           </span>
         </div>
@@ -1014,9 +1025,9 @@
       </article>
       <article class="team-card" data-line="impactos governanca etnobiologia" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/lana-resende-de-almeida.webp" alt="Lana Resende de Almeida">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/lana-resende-de-almeida.webp" alt="Lana Resende de Almeida">
           <span class="team-id">
-            <span class="team-name">Lana Resende de Almeida</span>
+            <span class="team-name" role="heading" aria-level="3">Lana Resende de Almeida</span>
             <span class="team-role" data-i18n="team.people.lana-resende-de-almeida.role">Collaborating researcher</span>
           </span>
         </div>
@@ -1038,9 +1049,9 @@
       </article>
       <article class="team-card" data-line="impactos etnobiologia" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/luis-filipe-ribeiro-santos.jpg" alt="Luís Filipe Ribeiro Santos">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/luis-filipe-ribeiro-santos.jpg" alt="Luís Filipe Ribeiro Santos">
           <span class="team-id">
-            <span class="team-name">Luís Filipe Ribeiro Santos</span>
+            <span class="team-name" role="heading" aria-level="3">Luís Filipe Ribeiro Santos</span>
             <span class="team-role" data-i18n="team.people.luis-filipe-ribeiro-santos.role">IC (undergraduate research)</span>
           </span>
         </div>
@@ -1064,9 +1075,9 @@
       </article>
       <article class="team-card" data-line="impactos governanca etnobiologia" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/helena-rachel-da-mota-araujo.jpg" alt="Helena Rachel da Mota Araujo">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/helena-rachel-da-mota-araujo.jpg" alt="Helena Rachel da Mota Araujo">
           <span class="team-id">
-            <span class="team-name">Helena Rachel da Mota Araujo</span>
+            <span class="team-name" role="heading" aria-level="3">Helena Rachel da Mota Araujo</span>
             <span class="team-role" data-i18n="team.people.helena-rachel-da-mota-araujo.role">Collaborating researcher</span>
           </span>
         </div>
@@ -1090,9 +1101,9 @@
       </article>
       <article class="team-card" data-line="impactos etnobiologia" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/soliene-teixeira-dos-santos.jpg" alt="Soliene Teixeira dos Santos">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/soliene-teixeira-dos-santos.jpg" alt="Soliene Teixeira dos Santos">
           <span class="team-id">
-            <span class="team-name">Soliene Teixeira dos Santos</span>
+            <span class="team-name" role="heading" aria-level="3">Soliene Teixeira dos Santos</span>
             <span class="team-role" data-i18n="team.people.soliene-teixeira-dos-santos.role">IC (undergraduate research)</span>
           </span>
         </div>
@@ -1111,9 +1122,9 @@
       </article>
       <article class="team-card" data-line="etnobiologia" data-primary="etnobiologia">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/gessica-f-assis.jpg" alt="Géssica F. Assis">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/gessica-f-assis.jpg" alt="Géssica F. Assis">
           <span class="team-id">
-            <span class="team-name">Géssica F. Assis</span>
+            <span class="team-name" role="heading" aria-level="3">Géssica F. Assis</span>
             <span class="team-role" data-i18n="team.people.gessica-f-assis.role">IC (undergraduate research)</span>
           </span>
         </div>
@@ -1136,7 +1147,7 @@
         <div class="team-avatar-strip">
           <span class="team-avatar">PC</span>
           <span class="team-id">
-            <span class="team-name">Pedro Vieira de Carvalho</span>
+            <span class="team-name" role="heading" aria-level="3">Pedro Vieira de Carvalho</span>
             <span class="team-role" data-i18n="team.people.pedro-vieira-de-carvalho.role">Collaborating researcher</span>
           </span>
         </div>
@@ -1158,9 +1169,9 @@
       </article>
       <article class="team-card" data-line="impactos governanca" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/deivide-almeida-dos-santos.jpeg" alt="Deivide Almeida dos Santos">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/deivide-almeida-dos-santos.jpeg" alt="Deivide Almeida dos Santos">
           <span class="team-id">
-            <span class="team-name">Deivide Almeida dos Santos</span>
+            <span class="team-name" role="heading" aria-level="3">Deivide Almeida dos Santos</span>
             <span class="team-role" data-i18n="team.people.deivide-almeida-dos-santos.role">IC (undergraduate research)</span>
           </span>
         </div>
@@ -1185,9 +1196,9 @@
       </article>
       <article class="team-card" data-line="etnobiologia" data-primary="etnobiologia">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/matheus-augusto-de-azevedo.jpg" alt="Matheus Augusto de Azevedo">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/matheus-augusto-de-azevedo.jpg" alt="Matheus Augusto de Azevedo">
           <span class="team-id">
-            <span class="team-name">Matheus Augusto de Azevedo</span>
+            <span class="team-name" role="heading" aria-level="3">Matheus Augusto de Azevedo</span>
             <span class="team-role" data-i18n="team.people.matheus-augusto-de-azevedo.role">IC (undergraduate research)</span>
           </span>
         </div>
@@ -1211,9 +1222,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/mateus-santos.jpg" alt="Mateus Santos">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/mateus-santos.jpg" alt="Mateus Santos">
           <span class="team-id">
-            <span class="team-name">Mateus Santos</span>
+            <span class="team-name" role="heading" aria-level="3">Mateus Santos</span>
             <span class="team-role" data-i18n="team.people.mateus-santos.role">Doutorando (phd student)</span>
           </span>
         </div>
@@ -1237,9 +1248,9 @@
       </article>
       <article class="team-card" data-line="etnobiologia" data-primary="etnobiologia">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/maria-eduarda-curie-menezes-melo.jpg" alt="Maria Eduarda Curie Menezes Melo">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/maria-eduarda-curie-menezes-melo.jpg" alt="Maria Eduarda Curie Menezes Melo">
           <span class="team-id">
-            <span class="team-name">Maria Eduarda Curie Menezes Melo</span>
+            <span class="team-name" role="heading" aria-level="3">Maria Eduarda Curie Menezes Melo</span>
             <span class="team-role" data-i18n="team.people.maria-eduarda-curie-menezes-melo.role">Collaborating researcher</span>
           </span>
         </div>
@@ -1260,9 +1271,9 @@
       </article>
       <article class="team-card" data-line="etnobiologia" data-primary="etnobiologia">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/thame-ferreira.jpg" alt="Thame Ferreira">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/thame-ferreira.jpg" alt="Thame Ferreira">
           <span class="team-id">
-            <span class="team-name">Thame Ferreira</span>
+            <span class="team-name" role="heading" aria-level="3">Thame Ferreira</span>
             <span class="team-role" data-i18n="team.people.thame-ferreira.role">Mestrando (masters student)</span>
           </span>
         </div>
@@ -1285,9 +1296,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/andres-felipe-arana-aguilar.jpg" alt="Andres Felipe Arana Aguilar">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/andres-felipe-arana-aguilar.jpg" alt="Andres Felipe Arana Aguilar">
           <span class="team-id">
-            <span class="team-name">Andres Felipe Arana Aguilar</span>
+            <span class="team-name" role="heading" aria-level="3">Andres Felipe Arana Aguilar</span>
             <span class="team-role" data-i18n="team.people.andres-felipe-arana-aguilar.role">Mestrando (masters student)</span>
           </span>
         </div>
@@ -1312,9 +1323,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/ju-neres.jpeg" alt="Ju Neres">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/ju-neres.jpeg" alt="Ju Neres">
           <span class="team-id">
-            <span class="team-name">Ju Neres</span>
+            <span class="team-name" role="heading" aria-level="3">Ju Neres</span>
             <span class="team-role" data-i18n="team.people.ju-neres.role">Doutorando (phd student)</span>
           </span>
         </div>
@@ -1339,9 +1350,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/maria-nogueira.jpeg" alt="Maria Nogueira">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/maria-nogueira.jpeg" alt="Maria Nogueira">
           <span class="team-id">
-            <span class="team-name">Maria Nogueira</span>
+            <span class="team-name" role="heading" aria-level="3">Maria Nogueira</span>
             <span class="team-role" data-i18n="team.people.maria-nogueira.role">Mestrando (masters student)</span>
           </span>
         </div>
@@ -1365,9 +1376,9 @@
       </article>
       <article class="team-card" data-line="impactos" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/iris-amati-martins.jpg" alt="Iris Amati Martins">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/iris-amati-martins.jpg" alt="Iris Amati Martins">
           <span class="team-id">
-            <span class="team-name">Iris Amati Martins</span>
+            <span class="team-name" role="heading" aria-level="3">Iris Amati Martins</span>
             <span class="team-role" data-i18n="team.people.iris-amati-martins.role">Collaborating researcher</span>
           </span>
         </div>
@@ -1390,9 +1401,9 @@
       </article>
       <article class="team-card" data-line="impactos etnobiologia" data-primary="impactos">
         <div class="team-avatar-strip">
-          <img class="team-avatar-photo" src="assets/team/karoline-agostinho.jpeg" alt="Karoline Agostinho">
+          <img class="team-avatar-photo" loading="lazy" decoding="async" src="assets/team/karoline-agostinho.jpeg" alt="Karoline Agostinho">
           <span class="team-id">
-            <span class="team-name">Karoline Agostinho</span>
+            <span class="team-name" role="heading" aria-level="3">Karoline Agostinho</span>
             <span class="team-role" data-i18n="team.people.karoline-agostinho.role">Pesquisador(a) de pós-doutorado (postdoctoral scholar)</span>
           </span>
         </div>
@@ -1416,9 +1427,9 @@
       </article>
       </div>
 
-      <button type="button" class="team-nav team-nav--next" id="team-next" aria-label="Next page">›</button>
+      <button type="button" class="team-nav team-nav--next" id="team-next" aria-label="Next page" data-i18n-aria="aria.next">›</button>
     </div>
-    <div class="team-page-indicator" id="team-page-indicator">1 / 1</div>
+    <div class="team-page-indicator" id="team-page-indicator" aria-live="polite">1 / 1</div>
     <div class="team-empty" id="team-empty" hidden data-i18n="team.empty">No researcher found for this filter.</div>
   </div>
 </section>
@@ -1430,7 +1441,7 @@
     <div class="rv coord-card">
       <div class="coord-photo-wrap">
         <span class="coord-photo-badge" aria-hidden="true"></span>
-        <img src="assets/photo-coordinator.jpg" alt="Dra Luisa Maria Diele-Viegas" class="coord-photo">
+        <img src="assets/photo-coordinator.jpg" alt="Dra Luisa Maria Diele-Viegas" class="coord-photo" loading="lazy">
       </div>
       <div>
         <span class="coord-role" data-i18n="coord.role">Coordination</span>
@@ -1442,12 +1453,12 @@
 
     <div class="marquee-wrap rv">
       <div class="marquee-track">
-        <img src="assets/photo-fieldwork.jpg" alt="Fieldwork">
-        <img src="assets/photo-network.jpg" alt="Collaborative network">
-        <img src="assets/photo-diplomacy.jpg" alt="Science diplomacy">
-        <img src="assets/photo-fieldwork.jpg" alt="" aria-hidden="true">
-        <img src="assets/photo-network.jpg" alt="" aria-hidden="true">
-        <img src="assets/photo-diplomacy.jpg" alt="" aria-hidden="true">
+        <img src="assets/photo-fieldwork.jpg" alt="Fieldwork" data-i18n-alt="alt.fieldwork" loading="lazy">
+        <img src="assets/photo-network.jpg" alt="Collaborative network" data-i18n-alt="alt.network" loading="lazy">
+        <img src="assets/photo-diplomacy.jpg" alt="Science diplomacy" data-i18n-alt="alt.diplomacy" loading="lazy">
+        <img src="assets/photo-fieldwork.jpg" alt="" aria-hidden="true" loading="lazy">
+        <img src="assets/photo-network.jpg" alt="" aria-hidden="true" loading="lazy">
+        <img src="assets/photo-diplomacy.jpg" alt="" aria-hidden="true" loading="lazy">
       </div>
     </div>
   </div>
@@ -1458,9 +1469,9 @@
   <div class="container">
     <h2 class="rv contact-title" data-i18n="contact.title">Contact</h2>
     <div class="contact-links">
-      <a href="mailto:luisa.mviegas@gmail.com" class="rv contact-link">
+      <a href="mailto:biodiva.lab@gmail.com" class="rv contact-link">
         <span class="contact-icon" aria-hidden="true">✉</span>
-        <span class="contact-label">luisa.mviegas@gmail.com</span>
+        <span class="contact-label">biodiva.lab@gmail.com</span>
       </a>
       <a href="https://www.instagram.com/biodiva.lab/" target="_blank" rel="noopener" class="rv contact-link">
         <span class="contact-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F2A1F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></span>
@@ -1488,10 +1499,10 @@
   <div class="container container--wide">
     <div class="footer-top">
       <div class="footer-brand">
-        <img src="assets/logo-chameleon.png" alt="BioDiVa Lab" class="footer-logo">
+        <img src="assets/logo-chameleon.png" alt="" class="footer-logo">
         <span class="footer-brand-name">BioDiVa Lab</span>
       </div>
-      <nav class="footer-nav" aria-label="Footer">
+      <nav class="footer-nav" aria-label="Footer" data-i18n-aria="aria.footer">
         <a href="#about" data-i18n="nav.about">About</a>
         <a href="#research" data-i18n="nav.research">Research</a>
         <a href="#how" data-i18n="nav.how">How it works</a>
@@ -1503,15 +1514,15 @@
     <div class="footer-rule"></div>
     <div class="footer-bottom">
       <small data-i18n="footer.line">BioDiVa Lab — (bio)diversity in the Anthropocene.</small>
-      <a href="mailto:luisa.mviegas@gmail.com">luisa.mviegas@gmail.com</a>
+      <a href="mailto:biodiva.lab@gmail.com">biodiva.lab@gmail.com</a>
     </div>
   </div>
 </footer>
 
 </div>
 
-<div class="photo-lightbox" id="photo-lightbox" hidden>
-  <button type="button" class="photo-lightbox-close" id="photo-lightbox-close" aria-label="Close">&times;</button>
+<div class="photo-lightbox" id="photo-lightbox" role="dialog" aria-modal="true" aria-labelledby="photo-lightbox-img" hidden>
+  <button type="button" class="photo-lightbox-close" id="photo-lightbox-close" aria-label="Close" data-i18n-aria="aria.close">&times;</button>
   <img class="photo-lightbox-img" id="photo-lightbox-img" src="" alt="">
 </div>
 
