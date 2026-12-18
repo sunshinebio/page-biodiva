@@ -3,9 +3,16 @@
 
 const TRANSLATIONS = {
   en: {
+    meta: {
+      title: 'BioDiVa Lab — (bio)diversity in the Anthropocene',
+      description: 'BioDiVa Lab is a decentralized, collaborative research network for biodiversity science across borders.'
+    },
+    a11y: { skip: 'Skip to main content', enlarge: 'Enlarge photo of ' },
+    aria: { primary: 'Main menu', language: 'Language', menu: 'Menu', mobile: 'Mobile menu', filter: 'Filter by research line', prev: 'Previous page', next: 'Next page', footer: 'Footer menu', close: 'Close' },
+    alt: { fieldwork: 'Fieldwork', network: 'Collaborative network', diplomacy: 'Science diplomacy' },
     brandSub: 'Laboratory of (bio)diversity in the Anthropocene',
     nav: { about: 'About', research: 'Research', how: 'How it works', network: 'Network', coord: 'Coordination', contact: 'Contact' },
-    labels: { about: 'About the lab', mission: 'Mission', research: 'Research lines', how: 'How does it works?', values: 'Values', network: 'Collaborative network', coord: 'Coordination', countries: 'Across the world' },
+    labels: { about: 'About the lab', mission: 'Mission', research: 'Research lines', how: 'How does it work?', values: 'Values', network: 'Collaborative network', coord: 'Coordination', countries: 'Across the world' },
     heroBefore: 'A decentralized model for collaborative ',
     heroColored: 'biodiversity science',
     heroAfter: ' across borders',
@@ -14,7 +21,7 @@ const TRANSLATIONS = {
       p1: 'The BioDivA Lab is a decentralized and collaborative research network designed to transform how biodiversity science is produced, shared, and applied.',
       p2: 'The lab connects researchers across institutions, countries, and career stages to co-develop projects in ecology, evolution, and conservation.'
     },
-    mission: 'To promote a diverse, inclusive, and healthier scientific community, compromised with open, ethical, and transparent science production and the construction of a collaborative and transdisciplinary network to fight the complex challenges from the Anthropocene.',
+    mission: 'To promote a diverse, inclusive, and healthier scientific community, committed to open, ethical, and transparent science production and the construction of a collaborative and transdisciplinary network to fight the complex challenges from the Anthropocene.',
     research: [
       'The Impacts of human activities on natural and human systems',
       'Science Governance and Diplomacy',
@@ -28,7 +35,7 @@ const TRANSLATIONS = {
       'Innovation and Creativity',
       'Education and Science Outreach',
       'Inclusion and Equal Opportunities',
-      'Compromise with and Equal and Sustainable World'
+      'Commitment to an Equal and Sustainable World'
     ],
     win: {
       structure: 'This structure enables the integration of diverse expertise and perspectives while promoting scientific inclusivity, training, and equitable participation in research.',
@@ -342,6 +349,13 @@ const TRANSLATIONS = {
     }
   },
   pt: {
+    meta: {
+      title: 'BioDiVa Lab — (bio)diversidade no Antropoceno',
+      description: 'O BioDiVa Lab é uma rede de pesquisa descentralizada e colaborativa para a ciência da biodiversidade, sem fronteiras.'
+    },
+    a11y: { skip: 'Ir para o conteúdo principal', enlarge: 'Ampliar foto de ' },
+    aria: { primary: 'Menu principal', language: 'Idioma', menu: 'Menu', mobile: 'Menu do celular', filter: 'Filtrar por linha de pesquisa', prev: 'Página anterior', next: 'Próxima página', footer: 'Menu do rodapé', close: 'Fechar' },
+    alt: { fieldwork: 'Trabalho de campo', network: 'Rede colaborativa', diplomacy: 'Diplomacia científica' },
     brandSub: 'Laboratório de (bio)diversidade no Antropoceno',
     nav: { about: 'Sobre', research: 'Pesquisa', how: 'Como funciona', network: 'Rede', coord: 'Coordenação', contact: 'Contato' },
     labels: { about: 'Sobre o laboratório', mission: 'Missão', research: 'Linhas de pesquisa', how: 'Como funciona?', values: 'Valores', network: 'Rede colaborativa', coord: 'Coordenação', countries: 'Pelo mundo' },
@@ -716,6 +730,22 @@ function applyLang(lang) {
     const value = resolvePath(dict, el.getAttribute('data-i18n'));
     if (typeof value === 'string') el.textContent = value;
   });
+  document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
+    const value = resolvePath(dict, el.getAttribute('data-i18n-aria'));
+    if (typeof value === 'string') el.setAttribute('aria-label', value);
+  });
+  document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+    const value = resolvePath(dict, el.getAttribute('data-i18n-alt'));
+    if (typeof value === 'string') el.setAttribute('alt', value);
+  });
+  document.querySelectorAll('.team-avatar-photo').forEach((img) => {
+    img.setAttribute('aria-label', dict.a11y.enlarge + img.alt);
+  });
+  if (dict.meta) {
+    document.title = dict.meta.title;
+    const desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.setAttribute('content', dict.meta.description);
+  }
   document.getElementById('lang-en').setAttribute('aria-pressed', String(lang === 'en'));
   document.getElementById('lang-pt').setAttribute('aria-pressed', String(lang === 'pt'));
   try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
@@ -754,6 +784,7 @@ function initTeamFilters() {
 
   let filter = 'all';
   let page = 0;
+  buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.classList.contains('active'))));
 
   function render() {
     const filtered = filter === 'all' ? cards : cards.filter((c) => c.getAttribute('data-line').split(' ').includes(filter));
@@ -774,8 +805,9 @@ function initTeamFilters() {
 
   buttons.forEach((btn) => {
     btn.addEventListener('click', () => {
-      buttons.forEach((b) => b.classList.remove('active'));
+      buttons.forEach((b) => { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
       btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
       filter = btn.getAttribute('data-filter');
       page = 0;
       render();
@@ -793,20 +825,26 @@ function initPhotoLightbox() {
   const lightboxImg = document.getElementById('photo-lightbox-img');
   const closeBtn = document.getElementById('photo-lightbox-close');
 
+  let lastFocus = null;
   function open(src, alt) {
+    lastFocus = document.activeElement;
     lightboxImg.src = src;
     lightboxImg.alt = alt || '';
     lightbox.hidden = false;
+    closeBtn.focus();
   }
   function close() {
     lightbox.hidden = true;
     lightboxImg.src = '';
+    if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
   }
+  lightbox.addEventListener('keydown', (e) => {
+    if (e.key === 'Tab') { e.preventDefault(); closeBtn.focus(); }
+  });
 
   document.querySelectorAll('.team-avatar-photo').forEach((img) => {
     img.setAttribute('tabindex', '0');
     img.setAttribute('role', 'button');
-    img.setAttribute('aria-label', 'Enlarge photo of ' + img.alt);
     img.addEventListener('click', () => open(img.src, img.alt));
     img.addEventListener('keydown', (e) => {
       if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(img.src, img.alt); }
